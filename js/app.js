@@ -303,7 +303,6 @@ function initUniversities() {
   render();
 }
 
-// ---------- start the right code for the page ----------
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
   const page = document.body.dataset.page;
